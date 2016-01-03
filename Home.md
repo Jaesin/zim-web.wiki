@@ -21,8 +21,9 @@ Alternately it is possible to connect to the RAMPS board via `arcontrol -b 25000
 
 This section needs allot of work. Feel free to contribute.
 
+
 | Command                       | G-Code | Params   | Response | Notes            |
-| -----------------------------:| ------ | -------- | -------- |                  |
+| -----------------------------:| ------ | -------- | -------- | ---------------- |
 | PRINTERSTATE_GET_EXTRUD       | M1601  | ?        | ?        |                  |
 | PRINTERSTATE_SET_EXTRUDR      | T0     | ?        | ?        |                  |
 | PRINTERSTATE_SET_EXTRUDL      | T1     | ?        | ?        |                  |
